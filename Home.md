@@ -30,6 +30,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * `album_id` references `albums`
+* index on `album_id`
 
 ### `albums`
 
@@ -43,6 +44,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * `artist_id` references `artists`
+* index on `artist_id`
 
 ### `artists`
 
@@ -67,6 +69,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * `user_id` references `users`
+* index on `user_id`
 
 ### `playlist_songs` (join table)
 
@@ -79,6 +82,7 @@
 | updated_at   | datetime  | not null                       |
 * `song_id` references `songs`
 * `playlist_id` references `playlists`
+* index on `[:song_id, :playlist_id], unique: true`
 
 ### `follows` (polymorphic join table)
 
@@ -92,6 +96,7 @@
 | updated_at   | datetime  | not null                       |
 * `user_id` references `users`
 * `followed_id` references `users, artists` or `playlists`
+* index on `[:user_id, :followed_id], unique: true`
 
 ### `saves` (polymorphic join table)
 
@@ -105,3 +110,4 @@
 | updated_at   | datetime  | not null                       |
 * `user_id` references `users`
 * `saved_id` references `songs, albums` or `playlists`
+* index on `[:user_id, :saved_id], unique: true`
