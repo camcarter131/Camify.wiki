@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-### `Users`
+### `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -16,9 +16,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * index on `username, unique: true`
+* index on `email, unique: true`
 * index on `session_token, unique: true`
 
-### `Songs`
+### `songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -28,8 +29,9 @@
 | duration    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* `album_id` references `albums`
 
-### `Albums`
+### `albums`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -40,8 +42,9 @@
 | release_year | integer   | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+* `artist_id` references `artists`
 
-### `Artists`
+### `artists`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -52,7 +55,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-### `Playlists`
+### `playlists`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -63,8 +66,9 @@
 | description  | text      |                                |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+* `user_id` references `users`
 
-### `Playlist_songs` (join table)
+### `playlist_songs` (join table)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -73,8 +77,10 @@
 | playlist_id  | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+* `song_id` references `songs`
+* `playlist_id` references `playlists`
 
-### `Follows` (polymorphic join table)
+### `follows` (polymorphic join table)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -84,8 +90,10 @@
 | followed_type| string    | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+* `user_id` references `users`
+* `followed_id` references `users, artists` or `playlists`
 
-### `Saves` (polymorphic join table)
+### `saves` (polymorphic join table)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -95,3 +103,5 @@
 | saved_type   | string    | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+* `user_id` references `users`
+* `saved_id` references `songs, albums` or `playlists`
