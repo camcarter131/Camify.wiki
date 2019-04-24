@@ -15,3 +15,14 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+### Songs
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| album_id    | integer   | not null, indexed, foreign key |
+| duration    | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
