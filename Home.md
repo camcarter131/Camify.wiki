@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-### Users
+### `Users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-### Songs
+### `Songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -27,7 +27,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-### Albums
+### `Albums`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -39,7 +39,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-### Artists
+### `Artists`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -47,5 +47,27 @@
 | name         | string    | not null                       |
 | image_url    | string    |                                |
 | description  | text      |                                |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+### `Playlists`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| user_id      | integer   | not null, indexed, foreign key |
+| image_url    | string    |                                |
+| description  | text      |                                |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+### `Playlist_songs`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| song_id      | integer   | not null, indexed, foreign key |
+| playlist_id  | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
