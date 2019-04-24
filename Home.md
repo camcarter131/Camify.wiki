@@ -1,6 +1,8 @@
-Welcome to the Camify wiki!
+# Welcome to the Camify wiki!
 
-# Users
+## Database Schema
+
+### Users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
