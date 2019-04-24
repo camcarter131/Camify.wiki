@@ -1,5 +1,7 @@
 Welcome to the Camify wiki!
 
+# Users
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
