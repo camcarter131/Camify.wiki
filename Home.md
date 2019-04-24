@@ -26,3 +26,26 @@
 | duration    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+### Albums
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| artist_id    | integer   | not null, indexed, foreign key |
+| image_url    | string    |                                |
+| release_year | integer   | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+### Artists
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| image_url    | string    |                                |
+| description  | text      |                                |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
