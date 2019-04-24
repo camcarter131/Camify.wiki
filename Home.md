@@ -62,7 +62,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-### `Playlist_songs`
+### `Playlist_songs` (join table)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
