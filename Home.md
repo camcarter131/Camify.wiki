@@ -3,9 +3,9 @@ Welcome to the Camify wiki!
 `Users`
 | column   | data | other |
 |----------|------|-------|
-| id       |      |       |
-| password |      |       |
-|          |      |       |
-|          |      |       |
-|          |      |       |
-|          |      |       |
+| id       |   a  |     a |
+| password |   a  |    a  |
+|   a      |   a  |  a    |
+|  a       |   a  |  a    |
+|     a    |   a  |  a    |
+|      a   |   a  |  a    |
