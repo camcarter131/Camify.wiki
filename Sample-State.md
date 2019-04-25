@@ -28,7 +28,7 @@ sample_state = {
         albums: {
             132: {
                 id: 132,
-                name: "808s and Heartbreaks",
+                name: "808s and Heartbreak",
                 artist_id: 37265,
                 image_url: "http://www.kanye.com/808s",
                 release_year: 2009
