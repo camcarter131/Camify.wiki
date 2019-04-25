@@ -1,57 +1,120 @@
 ```js
-{
-  entities: {
-    songs: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
+sample_state = {
+    entities: {
+        songs: {
+            45: {
+                id: 45,
+                name: "Mona Lisa",
+                album_id: 231,
+                duration: 308
+            },
+            16: {
+                id: 16,
+                name: "Sicko Mode",
+                album_id: 25,
+                duration: 202
+            }
+        },
+        users: {
+            13: {
+                id: 13,
+                displayed_name: "Joe Rogers"
+            },
+            435: {
+                id: 435,
+                displayed_name: "Jakey Jakey"
+            }
+        },
+        albums: {
+            132: {
+                id: 132,
+                name: "808s and Heartbreaks",
+                artist_id: 37265,
+                image_url: "http://www.kanye.com/808s",
+                release_year: 2009
+            },
+            42246: {
+                id: 42246,
+                name: "Texas Flood",
+                artist_id: 37265,
+                image_url: "http://www.srv.com/texas_flood",
+                release_year: 1983
+            }
+        },
+        artists: {
+            982: {
+                id: 982,
+                name: "Travis Scott",
+                image_url: "http://www.ts.com/images",
+                description: "Rapper from Houston"
+            },
+            4112: {
+                id: 4112,
+                name: "Stevie Ray Vaughan",
+                image_url: "http://www.srv.com/images",
+                description: "Guitarist from Dalls"
+            }
+        },
+        playlists: {
+            869: {
+                id: 869,
+                name: "Pump it Up",
+                image_url: "http://www.trampolines.com/images",
+            },
+            8209: {
+                id: 8209,
+                name: "Slow Jazz",
+                image_url: "http://www.jazz_hands.com/images",
+            }
+        },
+        playlist_songs: {
+            5254: {
+                id: 5254,
+                song_id: 43,
+                playlist_id: 12429
+            },
+            122: {
+                id: 122,
+                song_id: 43,
+                playlist_id: 928
+            }
+        },
+        follows: {
+            71: {
+                id: 71,
+                user_id: 3,
+                followed_id: 41,
+                followed_type: "artist"
+            },
+            625: {
+                id: 625,
+                user_id: 3,
+                followed_id: 922,
+                followed_type: "playlist"
+            }
+        },
+        saves: {
+            66161: {
+                id: 66161,
+                user_id: 4348,
+                saved_id: 12,
+                saved_type: "song"
+            },
+            9022: {
+                id: 9022,
+                user_id: 904,
+                saved_id: 446,
+                saved_type: "album"
+            }
+        }
     },
-    users: {
-      13: {
-        id: 13,
-        username: "joey_rogers_13",
-        authoredChirpIds: [1, 3]        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+    ui: {
+        loading: true / false
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+    errors: {
+        login: ["Incorrect username/password combination"],
+    },
+    session: { 
+        currentUserId: 25 
     }
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
 }
