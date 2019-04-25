@@ -60,7 +60,6 @@
 | name         | string    | not null                       |
 | user_id      | integer   | not null, indexed, foreign key |
 | image_url    | string    |                                |
-| description  | text      |                                |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * `user_id` references `users`
