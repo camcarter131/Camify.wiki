@@ -59,12 +59,14 @@ sample_state = {
             869: {
                 id: 869,
                 name: "Pump it Up",
-                imageUrl: "http://www.trampolines.com/images",
+                userId: 685,
+                imageUrl: "http://www.trampolines.com/images"
             },
             8209: {
                 id: 8209,
                 name: "Slow Jazz",
-                imageUrl: "http://www.jazz_hands.com/images",
+                userId: 7747,
+                imageUrl: "http://www.jazz_hands.com/images"
             }
         },
         playlistSongs: {
