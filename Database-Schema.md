@@ -58,7 +58,6 @@
 | playlist_id  | integer   | not null, indexed, foreign key |
 * `song_id` references `songs`
 * `playlist_id` references `playlists`
-* index on `[:song_id, :playlist_id], unique: true`
 
 ### `follows` (polymorphic join table)
 
@@ -70,7 +69,6 @@
 | followed_type| string    | not null                       |
 * `user_id` references `users`
 * `followed_id` references `users, artists` or `playlists`
-* index on `[:user_id, :followed_id], unique: true`
 
 ### `saves` (polymorphic join table)
 
@@ -82,4 +80,3 @@
 | saved_type   | string    | not null                       |
 * `user_id` references `users`
 * `saved_id` references `songs, albums` or `playlists`
-* index on `[:user_id, :saved_id], unique: true`
