@@ -14,7 +14,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| name        | string    | not null                       |
+| name        | string    | not null, indexed              |
 | album_id    | integer   | not null, indexed, foreign key |
 | duration    | integer   | not null                       |
 * `album_id` references `albums`
