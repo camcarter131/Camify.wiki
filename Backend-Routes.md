@@ -12,6 +12,22 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+`songs`
+* `GET /api/songs` - returns songs (filtered by `data/params`)
+* `GET /api/songs/:song_id` - returns song
+
+`artists`
+* `GET /api/artists` - returns artists (filtered by `data/params`)
+* `GET /api/artists/:artist_id` - returns artist
+
+`albums`
+* `GET /api/albums` - returns albums (filtered by `data/params`)
+* `GET /api/albums/:album_id` - returns album
+
+`playlists`
+* `GET /api/playlists` - returns playlists (filtered by `data/params`)
+* `GET /api/playlists/:playlist_id` - returns playlist
+
 `follows`
 * `POST /api/:followed_id/follows` - follow an artist, playlist, or user
 * `DELETE /api/:followed_id/follows` - unfollow an artist, playlist, or user
