@@ -27,6 +27,9 @@
 `playlists`
 * `GET /api/playlists` - returns playlists (filtered by `data/params`)
 * `GET /api/playlists/:playlist_id` - returns playlist
+* `POST /api/playlists` - create new playlist
+* `PATCH /api/playlists/:playlist_id` - update playlist
+* `DELETE /api/playlists/:playlist_id` - delete playlist
 
 `follows`
 * `POST /api/:followed_id/follows` - follow an artist, playlist, or user
