@@ -59,17 +59,6 @@
 * `song_id` references `songs`
 * `playlist_id` references `playlists`
 
-### `follows` (polymorphic join table)
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| user_id      | integer   | not null, indexed, foreign key |
-| followed_id  | integer   | not null, indexed, foreign key |
-| followed_type| string    | not null                       |
-* `user_id` references `users`
-* `followed_id` references `users, artists` or `playlists`
-
 ### `saves` (polymorphic join table)
 
 | column name  | data type | details                        |
@@ -79,4 +68,4 @@
 | saved_id     | integer   | not null, indexed, foreign key |
 | saved_type   | string    | not null                       |
 * `user_id` references `users`
-* `saved_id` references `songs, albums` or `playlists`
+* `saved_id` references `songs, artists, albums` or `playlists`
