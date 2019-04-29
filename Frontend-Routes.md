@@ -6,7 +6,8 @@ The components are organized as follows:
     * `Main Component`
     * `Playbar`
 
-The following routes, defined in App, will be rendered in the Main Component between the Nav and the Footer
+The following routes, defined in App, will be rendered in the Main Component between the Nav and the Playbar.
+
 * `/`
   * `Splash`
 * `/login`
