@@ -31,10 +31,6 @@
 * `PATCH /api/playlists/:playlist_id` - update playlist
 * `DELETE /api/playlists/:playlist_id` - delete playlist
 
-`follows`
-* `POST /api/:followed_id/follows` - follow an artist, playlist, or user
-* `DELETE /api/:followed_id/follows` - unfollow an artist, playlist, or user
-
 `saves`
-* `POST /api/:saved_id/saves` - save a song, playlist, or album
-* `DELETE /api/:saved_id/saves` - unsave a song, playlist, or album
+* `POST /api/:saved_id/saves` - save a song, playlist, artist, or album
+* `DELETE /api/:saved_id/saves` - unsave a song, playlist, artist, or album
