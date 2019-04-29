@@ -18,10 +18,10 @@ Camify, a Spotify Clone, allows users to browse music by a variety of different 
 ### 5. Continuous play while navigating site (05/07/2019, 2 days)
 * Song is shown in the Playbar at the bottom of page
 * Song can be paused, played, or skipped from Playbar 
-* Playbar is not affected by navigating around site
+* Play is not affected by navigating around site
 
-### 6. Following playlists/users/artists (05/08/2019, 1 day)
-* Users can follow playlists, other users, and artists
-* 
+### 6. Saving playlists/artists/albums/songs (05/08/2019, 1 day)
+* Saved items show up in library
+* Saving an album adds album songs to saved songs
 
 ### 7. Production README (05/09/2019, 0.5 days)
