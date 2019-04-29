@@ -81,20 +81,6 @@ sample_state = {
                 playlistId: 928
             }
         },
-        follows: {
-            71: {
-                id: 71,
-                userId: 3,
-                followedId: 41,
-                followedType: "artist"
-            },
-            625: {
-                id: 625,
-                userId: 3,
-                followedId: 922,
-                followedType: "playlist"
-            }
-        },
         saves: {
             66161: {
                 id: 66161,
