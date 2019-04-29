@@ -13,9 +13,36 @@ The following routes, defined in App, will be rendered in the Main Component bet
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/`
-  * `SessionForm`
-
+* `/library`
+  * `Library`
+    * `PlaylistIndex`
+      * `PlaylistItem`
+    * `SongIndex`
+      * `SongItem`
+    * `AlbumIndex`
+      * `AlbumItem`
+    * `ArtistIndex`
+      * `ArtistItem`
+* `/home`
+  * `Home`
+    * `PlaylistIndex`
+      * `PlaylistItem`
+    * `ArtistIndex`
+      * `ArtistItem`
+* `/search`
+  * `SearchBar`
+    * `SearchResult`
+* `/playlists/:playlistId`
+  * `PlaylistShow`
+    * `SongItem`
+* `/artists/:artistId`
+  * `ArtistShow`
+    * `SongItem`
+    * `AlbumItem`
+* `/albums/:albumId`
+  * `AlbumShow`
+    * `SongItem`
+    
 
 
 
