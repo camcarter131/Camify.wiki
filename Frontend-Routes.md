@@ -4,7 +4,7 @@ The components are organized as follows:
   * `App`
     * `Nav`
     * `Main Component`
-    * `Footer`
+    * `Playbar`
 
 The following routes, defined in App, will be rendered in the Main Component between the Nav and the Footer
 * `/`
@@ -14,17 +14,25 @@ The following routes, defined in App, will be rendered in the Main Component bet
 * `/signup`
   * `SessionForm`
 * `/library`
-  * `Library`
+  * `PlaylistIndex`
     * `PlaylistItem`
-* `/home`
-  * `Home`
-    * `PlaylistIndex`
-      * `PlaylistItem`
-    * `ArtistIndex`
-      * `ArtistItem`
+* `/browse/featured`
+  * `PlaylistIndex`
+    * `PlaylistItem`
 * `/search`
   * `SearchBar`
-    * `SearchResult`
+* `/search/results`
+  * `SearchBar`
+  * `ArtistIndex`
+    * `ArtistItem`
+  * `AlbumIndex`
+    * `AlbumItem`
+  * `SongIndex`
+    * `SongItem`
+
+    
+
+
 * `/playlists/:playlistId`
   * `PlaylistShow`
     * `SongItem`
