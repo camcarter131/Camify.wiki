@@ -1,35 +1,35 @@
 The components are organized as follows:
 
-* `Root`
-  * `App`
-    * `Nav`
-    * `Main Component`
-    * `Playbar`
+* Root
+  * App
+    * Nav
+    * Main Component
+    * Playbar
 
 The following routes, defined in App, will be rendered in the Main Component between the Nav and the Playbar.
 
 * `/`
-  * `Splash`
+  * Splash
 * `/login`
-  * `SessionForm`
+  * SessionForm
 * `/signup`
-  * `SessionForm`
+  * SessionForm
 * `/library`
-  * `PlaylistIndex`
-    * `PlaylistItem`
+  * PlaylistIndex
+    * PlaylistItem
 * `/browse/featured`
-  * `PlaylistIndex`
-    * `PlaylistItem`
+  * PlaylistIndex
+    * PlaylistItem
 * `/search`
-  * `SearchBar`
+  * SearchBar
 * `/search/results`
-  * `SearchBar`
-  * `ArtistIndex`
-    * `ArtistItem`
-  * `AlbumIndex`
-    * `AlbumItem`
-  * `SongIndex`
-    * `SongItem`
+  * SearchBar
+  * ArtistIndex
+    * ArtistItem
+  * AlbumIndex
+    * AlbumItem
+  * SongIndex
+    * SongItem
 
     
 
