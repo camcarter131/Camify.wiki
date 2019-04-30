@@ -30,20 +30,16 @@ The following routes, defined in App, will be rendered in the Main Component bet
     * AlbumItem
   * SongIndex
     * SongItem
-
-    
-
-
 * `/playlists/:playlistId`
-  * `PlaylistShow`
-    * `SongItem`
+  * PlaylistShow
+    * SongItem
 * `/artists/:artistId`
-  * `ArtistShow`
-    * `SongItem`
-    * `AlbumItem`
+  * ArtistShow
+    * SongItem
+    * AlbumItem
 * `/albums/:albumId`
-  * `AlbumShow`
-    * `SongItem`
+  * AlbumShow
+    * SongItem
     
 
 
