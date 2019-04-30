@@ -26,7 +26,6 @@
 | id           | integer   | not null, primary key          |
 | name         | string    | not null, indexed              |
 | artist_id    | integer   | not null, indexed, foreign key |
-| image_url    | string    |                                |
 | release_year | integer   | not null                       |
 * `artist_id` references `artists`
 
@@ -36,7 +35,6 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | name         | string    | not null, indexed              |
-| image_url    | string    |                                |
 | description  | text      |                                |
 
 ### `playlists`
@@ -46,7 +44,6 @@
 | id           | integer   | not null, primary key          |
 | name         | string    | not null                       |
 | user_id      | integer   | not null, indexed, foreign key |
-| image_url    | string    |                                |
 * `user_id` references `users`
 
 ### `playlist_songs` (join table)
