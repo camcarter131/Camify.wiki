@@ -1,4 +1,6 @@
-# Welcome to the Camify wiki!
+Welcome to the Camify wiki!
+
+## Camify Design Documents
 
 * [Link to live page](camify.com)
 * [Backend Routes](https://github.com/camcarter131/Camify/wiki/Backend-Routes)
