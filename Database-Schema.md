@@ -42,7 +42,7 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| name         | string    | not null                       |
+| name         | string    | not null, indexed              |
 | user_id      | integer   | not null, indexed, foreign key |
 * `user_id` references `users`
 
